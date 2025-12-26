@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Types Implementation</title>
+    <!-- External CSS-->
+    <link rel="stylesheet" href="external.css">
+    <!-- Internal CSS-->
+     <style>
+        h2 {
+            color : coral;
+            text-align: side;
+            background-color: blueviolet;
+        }
+        .internal {
+            front-size:18px;
+            color: greenyellow;
+            background-color: blueviolet;
+            text-align: side;
+        }
+     </style>
+</head>
+<body>
+    <!--  Inline CSS-->
+    <h1 style="color: red; text-align: side; background-color: blue;">
+         Inline CSS Example
+    </h1>
+    span {
+        border: 2px solid;
+        background-color: lightgreen;
+        color: black;
+        margin-left:500px;
+        padding-left:30px;
+    }
+    <!-- Internal CSS --> 
+    <h2>Internal CSS Example</h2>
+    <p class="internal">
+        This paragraph is styled using internal CSS.
+    </p>
+    <!-- External CSS -->
+    <p class="external">
+        This paragraph is styled using external CSS.
+    </p>
+</body>
+</html>
